@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background: #eee;
+    font-family: Arial, Tahoma, sans-serif;
+    color: #222;
+}
+
+.container {
+    width: 900px;
+    max-width: 100%;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border: 1px solid #ccc;
+}
+
+.top-number {
+    text-align: center;
+    direction: ltr;
+    margin-bottom: 25px;
+    color: #777;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 10px;
+    direction: ltr;
+}
+
+td,
+th {
+    border: 1px solid #555;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.main-header td {
+    height: 60px;
+    font-weight: bold;
+}
+
+.form {
+    width: 10%;
+}
+
+.department {
+    width: 35%;
+    font-size: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    color: #555;
+    letter-spacing: 3px;
+}
+
+.logo small {
+    display: block;
+    font-size: 9px;
+}
+
+.revision td {
+    height: 30px;
+    text-align: left;
+    font-size: 12px;
+}
+
+.article-title {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.order-number {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.details th {
+    font-weight: normal;
+}
+
+.details td {
+    height: 48px;
+}
+
+.arabic {
+    direction: rtl;
+    text-align: center;
+}
+
+.dark-blue {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.total td {
+    height: 40px;
+}
+
+.special {
+    border: 1px solid #555;
+    padding: 25px 10px;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: underline;
+    direction: rtl;
+}
+
+.backing {
+    margin-top: 35px;
+}
+
+.backing td {
+    height: 45px;
+}
+
+.backing-title {
+    text-align: left;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+    .container {
+        width: 100%;
+        border: none;
+    }
+    @page {
+        size: A4;
+        margin: 10mm;
+    }
+}
+
+@media (max-width: 700px) {
+    .container {
+        overflow-x: auto;
+        padding: 10px;
+    }
+    table {
+        min-width: 650px;
+    }
+}
